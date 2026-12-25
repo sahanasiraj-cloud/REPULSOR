@@ -11,6 +11,10 @@ REPULSOR explores an alternative way of interacting with electronic devices by c
 
 The current prototype demonstrates gesture-based LED control and serves as a foundation for developing switchless control systems for other electronic devices.
 
+<img width="987" height="1024" alt="WhatsApp Image 2026-12-25 at 10 16 29 AM" src="https://github.com/user-attachments/assets/54876f18-17cf-48bc-b63d-60120d7c14c3" />
+<img width="1152" height="864" alt="WhatsApp Image 2026-12-25 at 10 16 29 AM (2)" src="https://github.com/user-attachments/assets/5babf450-5923-431e-bf1b-eb0a7e859af7" />
+
+
 ## Key Features
 
 - Gesture-controlled LED ON and OFF.
